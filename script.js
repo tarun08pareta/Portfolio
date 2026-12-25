@@ -59,26 +59,27 @@ window.addEventListener('hashchange', updateLocation);
 updateLocation();
 
 const copyButton = document.querySelector('.copy');
-const email = document.querySelector('a[href^="mailto:"]');
+const email = document.querySelector('.address');
 const feedback = document.querySelector('.feedback');
-if (navigator.clipboard?.writeText) {
-  copyButton.hidden = false;
-  let resetFeedback;
-  copyButton.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(email.textContent.trim());
-      feedback.textContent = 'Email address copied.';
-    } catch {
-      // The browser may expose the API but deny clipboard access.
-      const range = document.createRange();
-      range.selectNodeContents(email);
-      const selection = window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-      feedback.textContent = 'Email selected. Use your device’s copy command.';
-    }
-    clearTimeout(resetFeedback);
-    resetFeedback = setTimeout(() => { feedback.textContent = ''; }, 3500);
-  });
+let resetFeedback;
+
+function showCopyResult(copied, message) {
+  copyButton.querySelector('use').setAttribute('href', copied ? '#check' : '#copy');
+  feedback.textContent = message;
 }
+
+copyButton.hidden = false;
+copyButton.addEventListener('click', async () => {
+  clearTimeout(resetFeedback);
+  try {
+    await navigator.clipboard.writeText(email.textContent.trim());
+    showCopyResult(true, 'Email address copied.');
+  } catch {
+    // An insecure origin or denied permission can prevent clipboard access.
+    window.getSelection().selectAllChildren(email);
+    showCopyResult(false, 'Address selected. Use your device’s copy command.');
+  }
+  resetFeedback = setTimeout(() => showCopyResult(false, ''), 3500);
+});
+
 document.querySelector('#year').textContent = new Date().getFullYear();
