@@ -15,8 +15,8 @@ A static portfolio built with HTML, CSS and JavaScript. Open [index.html](index.
 ## Maintain the site
 
 - Edit the text, links, dates and metadata in `index.html`. Update the experience duration when the employment timeline changes.
-- Change palette and layout rules in `style.css`. The project walkthrough has its own rules in `project.css`.
-- `script.js` handles navigation, theme selection, clipboard feedback and the footer year.
+- Change the dark palette and spacing in `style.css`. The header, sections and footer share a 1,360px maximum content width. The project walkthrough has its own rules in `project.css`.
+- `script.js` handles navigation, clipboard feedback and the footer year.
 - Replace `Resume-Tarun Pareta.pdf` in place to preserve the résumé link, or update the href if its name changes.
 - Publish the two CSS files, HTML, JavaScript, PDF, `assets/` and `images/tarun.webp` with the same relative paths. The ZIP in `dist/` is a snapshot. Regenerate it after edits or publish the listed source files directly.
 

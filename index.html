@@ -5,17 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tarun Pareta | Software Developer · Angular, Java &amp; Spring Boot</title>
   <meta name="description" content="Explore Tarun Pareta’s Angular and TypeScript work at Quecto Systems and his Java 21 and Spring Boot notification engine, with source code and résumé.">
-  <meta name="theme-color" content="#0c0d10">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0c">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tarun Pareta | Software Developer">
   <meta property="og:description" content="Angular and TypeScript in production. Java and Spring Boot for reliable notification delivery. Explore my work and code.">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-  <!-- Restore the selected palette before painting, even on a slow connection. -->
-  <script>
-    try {
-      if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
-    } catch { /* Storage may be disabled. The default theme still works. */ }
-  </script>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="project.css">
   <script src="script.js" defer></script>
@@ -26,8 +21,7 @@
     <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
     <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></symbol>
-    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
-    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9.4 9.4 0 0 1 10 3a9.4 9.4 0 1 0 11 11Z"/></symbol>
+    <symbol id="briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0M12 13v3"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
@@ -53,12 +47,7 @@
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
       </nav>
-      <div class="header-actions">
-        <button class="icon-button theme-toggle" type="button" aria-label="Switch to light theme" hidden>
-          <svg aria-hidden="true"><use href="#sun"/></svg>
-        </button>
-        <a class="button compact" href="#contact">Contact Me <svg aria-hidden="true"><use href="#up-right"/></svg></a>
-      </div>
+      <a class="button compact" href="#contact">Contact Me <svg aria-hidden="true"><use href="#up-right"/></svg></a>
     </div>
   </header>
 
@@ -123,26 +112,27 @@
 
     <section id="experience" class="wrap block" aria-labelledby="experience-title">
       <h2 id="experience-title"><span>02.</span> Experience</h2>
-      <article class="job">
+      <article class="job surface">
         <div class="job-meta">
-          <h3>Quecto Systems</h3>
-          <p><time datetime="2025-06">June 2025</time> – Present</p>
+          <svg class="tile" aria-hidden="true"><use href="#briefcase"/></svg>
+          <div>
+            <h3>Associate Software Developer</h3>
+            <strong>Quecto Systems</strong>
+            <p><time datetime="2025-06">June 2025</time> – Present</p>
+          </div>
         </div>
-        <div>
-          <h3>Associate Software Developer</h3>
-          <ul class="bullets">
-            <li>Build reusable Angular and TypeScript components for a live client platform, using Tailwind CSS and SCSS for responsive layouts.</li>
-            <li>Connect screens to REST APIs and handle loading, successful responses and errors.</li>
-            <li>Trace production issues from the interface through API responses to database records and work with the team to fix them.</li>
-          </ul>
-        </div>
+        <ul class="bullets">
+          <li>Build reusable Angular and TypeScript components for a live client platform, using Tailwind CSS and SCSS for responsive layouts.</li>
+          <li>Connect screens to REST APIs and handle loading, successful responses and errors.</li>
+          <li>Trace production issues from the interface through API responses to database records and work with the team to fix them.</li>
+        </ul>
       </article>
     </section>
 
     <section id="projects" class="wrap block" aria-labelledby="projects-title">
       <h2 id="projects-title"><span>03.</span> Selected projects</h2>
       <!-- Separate personal backend work from responsibilities on the client project. -->
-      <article class="project featured">
+      <article class="project featured surface">
         <div>
           <p class="status">In progress</p>
           <h3>Centralized Notification &amp; Alerting Engine</h3>
@@ -172,10 +162,12 @@
           <p>I use Spring Security with JWT, Google OAuth2, role-based access control (RBAC) and API tokens. Users can view their own delivery history, while admins can monitor notifications across accounts.</p>
         </details>
       </article>
-      <article class="project client">
+      <article class="project client surface">
         <div>
           <p class="eyebrow">Client work</p>
           <h3>Celebigo</h3>
+        </div>
+        <div>
           <p>I built Angular screens for a platform where people book video calls, event appearances and shoutouts. My work covered profile browsing, pricing, availability, bookings and admin approvals.</p>
           <ul class="tags" aria-label="Project technologies">
             <li>Angular</li><li>TypeScript</li><li>Tailwind CSS</li><li>REST APIs</li>
@@ -188,24 +180,24 @@
     <section id="skills" class="wrap block" aria-labelledby="skills-title">
       <h2 id="skills-title"><span>04.</span> Skills</h2>
       <div class="skill-grid">
-        <div>
-          <svg aria-hidden="true"><use href="#browser"/></svg>
+        <div class="surface">
+          <svg class="tile" aria-hidden="true"><use href="#browser"/></svg>
           <h3>Frontend</h3>
           <p>My day-to-day work</p>
           <ul class="tags">
             <li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>RxJS</li><li>HTML</li><li>CSS / SCSS</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Responsive design</li>
           </ul>
         </div>
-        <div>
-          <svg aria-hidden="true"><use href="#server"/></svg>
+        <div class="surface">
+          <svg class="tile" aria-hidden="true"><use href="#server"/></svg>
           <h3>Backend</h3>
           <p>Building with Java and Spring</p>
           <ul class="tags">
             <li>Java 21</li><li>Core Java</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>OAuth2</li><li>Spring Data JPA</li><li>Hibernate</li><li>REST APIs</li>
           </ul>
         </div>
-        <div>
-          <svg aria-hidden="true"><use href="#database"/></svg>
+        <div class="surface">
+          <svg class="tile" aria-hidden="true"><use href="#database"/></svg>
           <h3>Databases &amp; tools</h3>
           <p>Storage, development and testing</p>
           <ul class="tags">
@@ -218,18 +210,22 @@
 
     <!-- Email remains usable even when the clipboard API or JavaScript is unavailable. -->
     <section id="contact" class="wrap block contact" aria-labelledby="contact-title">
-      <h2 id="contact-title"><span>05.</span> Contact me</h2>
-      <p>Have a role in mind or a question about my work? Get in touch.</p>
-      <div class="email-row">
-        <a href="mailto:tarun2001pareta@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>tarun2001pareta@gmail.com</a>
-        <button type="button" class="icon-button copy" aria-label="Copy email address" title="Copy email address" hidden>
-          <svg aria-hidden="true"><use href="#copy"/></svg>
-        </button>
+      <div>
+        <h2 id="contact-title"><span>05.</span> Contact me</h2>
+        <p>Have a role in mind or a question about my work? Get in touch.</p>
       </div>
-      <p class="feedback" role="status"></p>
-      <div class="socials">
-        <a href="https://github.com/tarun08pareta" target="_blank" rel="noopener"><img src="assets/icons/github.svg" alt="">GitHub<svg aria-hidden="true"><use href="#up-right"/></svg></a>
-        <a href="https://www.linkedin.com/in/tarun-pareta/" target="_blank" rel="noopener"><img src="assets/icons/linkedin.svg" alt="">LinkedIn<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+      <div>
+        <div class="email-row">
+          <a href="mailto:tarun2001pareta@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>tarun2001pareta@gmail.com</a>
+          <button type="button" class="icon-button copy" aria-label="Copy email address" title="Copy email address" hidden>
+            <svg aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+        </div>
+        <p class="feedback" role="status"></p>
+        <div class="socials">
+          <a href="https://github.com/tarun08pareta" target="_blank" rel="noopener"><img src="assets/icons/github.svg" alt="">GitHub<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+          <a href="https://www.linkedin.com/in/tarun-pareta/" target="_blank" rel="noopener"><img src="assets/icons/linkedin.svg" alt="">LinkedIn<svg aria-hidden="true"><use href="#up-right"/></svg></a>
+        </div>
       </div>
     </section>
   </main>
