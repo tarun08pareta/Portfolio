@@ -83,7 +83,7 @@
 .featured details[open] summary::after { transform: rotate(225deg); }
 .featured details p { margin: .35rem 0 .85rem; }
 
-/* The shorter client case study uses one row on wide displays. */
+/* Keep the client project highlights inside the existing description column. */
 .client {
   grid-template-columns: 1fr 3fr auto;
   align-items: center;
@@ -92,6 +92,7 @@
 .client h3 { margin-bottom: 0; }
 .client .eyebrow::before { width: 1.7rem; }
 .client .button { justify-self: start; }
+.client .bullets { margin-top: 1rem; padding: 0 0 0 1rem; border: 0; }
 .client .tags { margin-top: 1rem; }
 
 @media (max-width: 62rem) {
